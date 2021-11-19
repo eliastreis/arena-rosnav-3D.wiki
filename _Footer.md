@@ -23,8 +23,6 @@ Refer to the side bar for further information
 - Recover USB after Dualboot
     
     [https://www.pendrivelinux.com/restoring-your-usb-key-partition/](https://www.pendrivelinux.com/restoring-your-usb-key-partition/)
-    
-`
 - Resources for ackerman steering
     - [http://wiki.ros.org/teb_local_planner/Tutorials/Planning for car-like robots](http://wiki.ros.org/teb_local_planner/Tutorials/Planning%20for%20car-like%20robots)
     - [http://wiki.ros.org/teb_local_planner/Tutorials/Obstacle Avoidance and Robot Footprint Model](http://wiki.ros.org/teb_local_planner/Tutorials/Obstacle%20Avoidance%20and%20Robot%20Footprint%20Model) - for teb
