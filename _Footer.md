@@ -1,5 +1,8 @@
 _Collection of Information acquired during the IAS-Project_
 Refer to the side bar for further information
+
+- Large collection of further gazebo worlds: https://github.com/mlherd/Dataset-of-Gazebo-Worlds-Models-and-Maps
+
 - For `stepworld` function
     
      [http://osrf-distributions.s3.amazonaws.com/gazebo/api/1.3.0/classgazebo_1_1physics_1_1World.html](http://osrf-distributions.s3.amazonaws.com/gazebo/api/1.3.0/classgazebo_1_1physics_1_1World.html)
