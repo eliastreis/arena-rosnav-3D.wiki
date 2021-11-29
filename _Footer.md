@@ -45,3 +45,7 @@ Refer to the side bar for further information
     - [ ]  Ridge [https://www.clearpathrobotics.com/assets/guides/melodic/ridgeback/simulation.html](https://www.clearpathrobotics.com/assets/guides/melodic/ridgeback/simulation.html)
         - [ ]  [https://github.com/ridgeback](https://github.com/ridgeback)
     - [ ]  Maybe also: [https://hackaday.io/project/21885-rosbot-autonomous-robot-platform](https://hackaday.io/project/21885-rosbot-autonomous-robot-platform) or [https://husarion.com/tutorials/ros-tutorials/1-ros-introduction/](https://husarion.com/tutorials/ros-tutorials/1-ros-introduction/)
+
+- Build single package:
+1. `catkin_make --only-pkg-with-deps <target_package>`
+2. `catkin_make -DCATKIN_WHITELIST_PACKAGES=""` - to reset single package build afterwards
