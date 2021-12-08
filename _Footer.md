@@ -49,3 +49,7 @@ Refer to the side bar for further information
 - Build single package:
 1. `catkin_make --only-pkg-with-deps <target_package>`
 2. `catkin_make -DCATKIN_WHITELIST_PACKAGES=""` - to reset single package build afterwards
+
+- Helpful links for the multi threading discussion with gazebo:
+-> https://github.com/robotology/gym-ignition/discussions/363
+-> https://github.com/erlerobot/gym-gazebo/#display-the-simulation Here it is already implemented
