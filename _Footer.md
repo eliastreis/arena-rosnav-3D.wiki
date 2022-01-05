@@ -53,3 +53,6 @@ Refer to the side bar for further information
 - Helpful links for the multi threading discussion with gazebo:
 -> https://github.com/robotology/gym-ignition/discussions/363
 -> https://github.com/erlerobot/gym-gazebo/#display-the-simulation Here it is already implemented
+
+Catkin make for neotic
+catkin_make -DCMAKE_BUILD_TYPE=Release -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_CXX_STANDARD=14
